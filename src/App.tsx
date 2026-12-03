@@ -87,7 +87,7 @@ function getEnvironmentKey(provider: Provider): string {
 async function askModel(provider: Provider, apiKey: string, history: Message[]): Promise<string> {
   let response: Response;
   if (provider === "gemini") {
-    response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
+    response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
